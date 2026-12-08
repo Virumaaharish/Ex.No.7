@@ -318,5 +318,3 @@ The lab exercise produced a working prototype of a personal productivity assista
 - Design features that fit my own academic day, such as assignments, lab submissions and wellness reminders
 - Learn prompt engineering techniques (roles, rules, structured output, context injection) for better results
 - See how useful generative AI can be for solving everyday problems
-
-Output link (Drive): *(paste your drive link here)*
